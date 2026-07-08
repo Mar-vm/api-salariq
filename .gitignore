@@ -1,0 +1,11 @@
+@"
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.ipynb
+*.csv
+predict_local.py
+salarypredictor.h5
+"@ | Out-File -Encoding utf8 .gitignore
